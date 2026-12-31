@@ -1,8 +1,8 @@
 # Boost X Daily — 30 Desember 2026
 
-[![make.fun bounty](https://make.fun/badge/boost-x-daily-20261230-2000/bounty.svg)](https://make.fun/bounty/boost-x-daily-20261230-2000)
-[![make.fun status](https://make.fun/badge/boost-x-daily-20261230-2000/status.svg)](https://make.fun)
-[![make.fun reward](https://make.fun/badge/boost-x-daily-20261230-2000/reward.svg)](https://make.fun)
+[![make.fun bounty](https://make.fun/badge/boost-x-daily-20261230-2000.svg)](https://make.fun/bounty/boost-x-daily-20261230-2000)
+[![make.fun rank](https://make.fun/badge/boost-x-daily-20261230-2000/alfarelbimaa/boost-x-20261230-nabilavip/rank.svg)](https://make.fun/bounty/boost-x-daily-20261230-2000)
+[![make.fun reward](https://make.fun/badge/boost-x-daily-20261230-2000/alfarelbimaa/boost-x-20261230-nabilavip/reward.svg)](https://make.fun/bounty/boost-x-daily-20261230-2000)
 
 Entry untuk bounty **boost-x-daily-20261230-2000** dari akun **@nabilavip**.
 Play code: `makefun-lamp-hornet-cable`
